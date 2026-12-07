@@ -1,0 +1,81 @@
+{
+  "schema_version": 1,
+  "project": {
+    "name": "REPLACE_ME",
+    "variant": "primary",
+    "derived_from": null,
+    "units": "mm"
+  },
+  "artwork": {
+    "source": "",
+    "normalized_svg": "",
+    "manufacturing_geometry": "exact_vector",
+    "expected_artboard": {
+      "width": null,
+      "height": null,
+      "view_box": null
+    }
+  },
+  "geometry": {
+    "authoritative_dimension": "overall_size",
+    "overall_width": null,
+    "overall_height": null,
+    "main_plate_thickness": null,
+    "tile_backing_thickness": null,
+    "symbol_relief_height": null,
+    "pocket_depth": null,
+    "cap_thickness": null,
+    "insert_relief_height": null,
+    "concealed_skin_thickness": null,
+    "hole_center_spacing": null
+  },
+  "assembly": {
+    "mode": "keyed_parts",
+    "pocket_clearance_per_side": null,
+    "insert_clearance_per_side": null,
+    "locator_pin_diameter": null,
+    "test_coupon_required": true
+  },
+  "mounting": {
+    "mode": "none",
+    "screws": [],
+    "magnets": {
+      "diameter": null,
+      "depth": null,
+      "diameter_clearance": null,
+      "depth_clearance": null,
+      "printed_floor": null,
+      "printed_roof": null,
+      "positions": [],
+      "polarity_plan": ""
+    }
+  },
+  "printing": {
+    "printer": "",
+    "bed_width": 256.0,
+    "bed_height": 256.0,
+    "nozzle_diameter": 0.4,
+    "layer_height": 0.2,
+    "first_layer_height": 0.2,
+    "materials": [],
+    "plate_assignments": [],
+    "color_changes": [],
+    "hardware_pauses": []
+  },
+  "deliverables": {
+    "normalized_svg": true,
+    "step": true,
+    "individual_stls": true,
+    "standard_3mf": true,
+    "bambu_3mf": true,
+    "manifest": true,
+    "instructions": true,
+    "complete_archive": true
+  },
+  "approvals": {
+    "visual_direction_locked": false,
+    "manufacturing_spec_locked": false,
+    "final_package_accepted": false
+  }
+}
+

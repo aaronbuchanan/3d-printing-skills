@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fusion 360 for 3D Printing"
+  short_description: "Parametric Fusion models for practical 3D printing"
+  default_prompt: "Use $fusion-360-printing to build an editable Fusion model with named parameters and print-aware finishing."

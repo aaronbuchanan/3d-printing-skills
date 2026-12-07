@@ -1,0 +1,21 @@
+{
+  "bed_width": 256.0,
+  "bed_height": 256.0,
+  "margin": 8.0,
+  "gap": 5.0,
+  "plate_stride": 307.2,
+  "plates": [
+    {
+      "name": "Main plate",
+      "match": ["^00_", "main.*plate", "pocketed.*base"],
+      "layout": "center",
+      "expected_count": 1
+    },
+    {
+      "name": "Artwork parts",
+      "match": [".*"],
+      "layout": "pack",
+      "expected_count": null
+    }
+  ]
+}

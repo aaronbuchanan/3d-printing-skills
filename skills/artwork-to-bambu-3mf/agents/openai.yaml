@@ -1,0 +1,4 @@
+interface:
+  display_name: "Artwork to Bambu 3MF"
+  short_description: "Turn vector artwork into validated Bambu projects"
+  default_prompt: "Use $artwork-to-bambu-3mf to turn this artwork into a validated, organized Bambu Studio print project."
