@@ -29,6 +29,8 @@ Carry one manufacturing intent from source artwork through a verified print pack
 8. Preserve an accepted variant when the user asks for a structurally different alternative, such as stronger mounting or a different magnet array. Create a named variant rather than silently overwriting it.
 9. Never claim a project is print-ready from a successful export alone. Complete the relevant programmatic and Bambu Studio checks.
 
+For every multicolor print, minimize filament changes while preserving the requested palette, legibility, opacity, fit, and editable features. Group colors by height or by part when feasible. Compare viable layouts in the target slicer and report its actual filament-change count for each delivered profile. A palette of N used colors needs at least N − 1 changes on a single nozzle. Explain any additional changes needed for the design.
+
 ## Workflow
 
 ### 1. Initialize and lock the specification
