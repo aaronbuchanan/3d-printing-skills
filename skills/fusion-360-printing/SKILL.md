@@ -14,6 +14,8 @@ Build an editable design that the user can tune after the first print. Preserve 
 - Identify retained parts, mating surfaces, insertion/removal paths, and the intended print material. Ask only about missing information that changes the design; proceed with clearly labeled, reversible assumptions elsewhere.
 - For more than one physical part, create and name a component for each part **before** its geometry, then activate it before sketching. Use an assembly-capable design type when required by the installed Fusion version. A single part may contain multiple construction bodies; do not automatically turn every body into a separate component.
 
+For every multicolor print, plan orientation, body boundaries, and relief heights to minimize filament changes. Preserve functional geometry, finish, color coverage, and editable text. For a slicer handoff, compare practical alternatives and report the measured change count per profile. For CAD-only delivery, identify the intended color sequence and label the count as an estimate.
+
 ## Parameterize before building
 
 Make every dimension the user may tune a named parameter: measured envelope, fit clearance, wall/base thickness, feature size, spacing/count, and finishing radii. Use meaningful names, units, and comments describing the reference and purpose. Use expressions for dependent dimensions instead of repeating their evaluated numbers.
